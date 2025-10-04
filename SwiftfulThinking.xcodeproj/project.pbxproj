@@ -1,0 +1,705 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		891D44AD2E5EBD7A00AA1496 /* SwiftfulThinkingApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 891D44AC2E5EBD7A00AA1496 /* SwiftfulThinkingApp.swift */; };
+		891D44AF2E5EBD7A00AA1496 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 891D44AE2E5EBD7A00AA1496 /* ContentView.swift */; };
+		891D44B12E5EBD7B00AA1496 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 891D44B02E5EBD7B00AA1496 /* Assets.xcassets */; };
+		891D44B42E5EBD7B00AA1496 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 891D44B32E5EBD7B00AA1496 /* Preview Assets.xcassets */; };
+		891D44BB2E5EBD9300AA1496 /* FrameBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 891D44BA2E5EBD9300AA1496 /* FrameBootcamp.swift */; };
+		891D44BD2E5F7A5900AA1496 /* BackgroundAndOverlayBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 891D44BC2E5F7A5900AA1496 /* BackgroundAndOverlayBootcamp.swift */; };
+		891D44BF2E5FB8A000AA1496 /* StacksBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 891D44BE2E5FB8A000AA1496 /* StacksBootcamp.swift */; };
+		891D44DE2E6381A400AA1496 /* PaddingAndSpacerBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 891D44DD2E6381A400AA1496 /* PaddingAndSpacerBootcamp.swift */; };
+		891D44E02E64BCE200AA1496 /* SpacerBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 891D44DF2E64BCE200AA1496 /* SpacerBootcamp.swift */; };
+		8963594B2E904A8300F8C7C3 /* State.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8963594A2E904A8300F8C7C3 /* State.swift */; };
+		8963594D2E90A76000F8C7C3 /* SecondView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8963594C2E90A76000F8C7C3 /* SecondView.swift */; };
+		8963594F2E90CB9800F8C7C3 /* HomePage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8963594E2E90CB9800F8C7C3 /* HomePage.swift */; };
+		8963599E2E90CC2000F8C7C3 /* DMSans_18pt-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359502E90CC2000F8C7C3 /* DMSans_18pt-Black.ttf */; };
+		8963599F2E90CC2000F8C7C3 /* DMSans_18pt-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359512E90CC2000F8C7C3 /* DMSans_18pt-BlackItalic.ttf */; };
+		896359A02E90CC2000F8C7C3 /* DMSans_18pt-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359522E90CC2000F8C7C3 /* DMSans_18pt-Bold.ttf */; };
+		896359A12E90CC2000F8C7C3 /* DMSans_18pt-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359532E90CC2000F8C7C3 /* DMSans_18pt-BoldItalic.ttf */; };
+		896359A22E90CC2000F8C7C3 /* DMSans_18pt-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359542E90CC2000F8C7C3 /* DMSans_18pt-ExtraBold.ttf */; };
+		896359A32E90CC2000F8C7C3 /* DMSans_18pt-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359552E90CC2000F8C7C3 /* DMSans_18pt-ExtraBoldItalic.ttf */; };
+		896359A42E90CC2000F8C7C3 /* DMSans_18pt-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359562E90CC2000F8C7C3 /* DMSans_18pt-ExtraLight.ttf */; };
+		896359A52E90CC2000F8C7C3 /* DMSans_18pt-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359572E90CC2000F8C7C3 /* DMSans_18pt-ExtraLightItalic.ttf */; };
+		896359A62E90CC2000F8C7C3 /* DMSans_18pt-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359582E90CC2000F8C7C3 /* DMSans_18pt-Italic.ttf */; };
+		896359A72E90CC2000F8C7C3 /* DMSans_18pt-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359592E90CC2000F8C7C3 /* DMSans_18pt-Light.ttf */; };
+		896359A82E90CC2000F8C7C3 /* DMSans_18pt-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963595A2E90CC2000F8C7C3 /* DMSans_18pt-LightItalic.ttf */; };
+		896359A92E90CC2000F8C7C3 /* DMSans_18pt-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963595B2E90CC2000F8C7C3 /* DMSans_18pt-Medium.ttf */; };
+		896359AA2E90CC2000F8C7C3 /* DMSans_18pt-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963595C2E90CC2000F8C7C3 /* DMSans_18pt-MediumItalic.ttf */; };
+		896359AB2E90CC2000F8C7C3 /* DMSans_18pt-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963595D2E90CC2000F8C7C3 /* DMSans_18pt-Regular.ttf */; };
+		896359AC2E90CC2000F8C7C3 /* DMSans_18pt-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963595E2E90CC2000F8C7C3 /* DMSans_18pt-SemiBold.ttf */; };
+		896359AD2E90CC2000F8C7C3 /* DMSans_18pt-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963595F2E90CC2000F8C7C3 /* DMSans_18pt-SemiBoldItalic.ttf */; };
+		896359AE2E90CC2000F8C7C3 /* DMSans_18pt-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359602E90CC2000F8C7C3 /* DMSans_18pt-Thin.ttf */; };
+		896359AF2E90CC2000F8C7C3 /* DMSans_18pt-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359612E90CC2000F8C7C3 /* DMSans_18pt-ThinItalic.ttf */; };
+		896359B02E90CC2000F8C7C3 /* DMSans_24pt-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359622E90CC2000F8C7C3 /* DMSans_24pt-Black.ttf */; };
+		896359B12E90CC2000F8C7C3 /* DMSans_24pt-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359632E90CC2000F8C7C3 /* DMSans_24pt-BlackItalic.ttf */; };
+		896359B22E90CC2000F8C7C3 /* DMSans_24pt-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359642E90CC2000F8C7C3 /* DMSans_24pt-Bold.ttf */; };
+		896359B32E90CC2000F8C7C3 /* DMSans_24pt-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359652E90CC2000F8C7C3 /* DMSans_24pt-BoldItalic.ttf */; };
+		896359B42E90CC2000F8C7C3 /* DMSans_24pt-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359662E90CC2000F8C7C3 /* DMSans_24pt-ExtraBold.ttf */; };
+		896359B52E90CC2000F8C7C3 /* DMSans_24pt-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359672E90CC2000F8C7C3 /* DMSans_24pt-ExtraBoldItalic.ttf */; };
+		896359B62E90CC2000F8C7C3 /* DMSans_24pt-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359682E90CC2000F8C7C3 /* DMSans_24pt-ExtraLight.ttf */; };
+		896359B72E90CC2000F8C7C3 /* DMSans_24pt-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359692E90CC2000F8C7C3 /* DMSans_24pt-ExtraLightItalic.ttf */; };
+		896359B82E90CC2000F8C7C3 /* DMSans_24pt-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963596A2E90CC2000F8C7C3 /* DMSans_24pt-Italic.ttf */; };
+		896359B92E90CC2000F8C7C3 /* DMSans_24pt-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963596B2E90CC2000F8C7C3 /* DMSans_24pt-Light.ttf */; };
+		896359BA2E90CC2000F8C7C3 /* DMSans_24pt-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963596C2E90CC2000F8C7C3 /* DMSans_24pt-LightItalic.ttf */; };
+		896359BB2E90CC2000F8C7C3 /* DMSans_24pt-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963596D2E90CC2000F8C7C3 /* DMSans_24pt-Medium.ttf */; };
+		896359BC2E90CC2000F8C7C3 /* DMSans_24pt-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963596E2E90CC2000F8C7C3 /* DMSans_24pt-MediumItalic.ttf */; };
+		896359BD2E90CC2000F8C7C3 /* DMSans_24pt-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963596F2E90CC2000F8C7C3 /* DMSans_24pt-Regular.ttf */; };
+		896359BE2E90CC2000F8C7C3 /* DMSans_24pt-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359702E90CC2000F8C7C3 /* DMSans_24pt-SemiBold.ttf */; };
+		896359BF2E90CC2000F8C7C3 /* DMSans_24pt-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359712E90CC2000F8C7C3 /* DMSans_24pt-SemiBoldItalic.ttf */; };
+		896359C02E90CC2000F8C7C3 /* DMSans_24pt-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359722E90CC2000F8C7C3 /* DMSans_24pt-Thin.ttf */; };
+		896359C12E90CC2000F8C7C3 /* DMSans_24pt-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359732E90CC2000F8C7C3 /* DMSans_24pt-ThinItalic.ttf */; };
+		896359C22E90CC2000F8C7C3 /* DMSans_36pt-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359742E90CC2000F8C7C3 /* DMSans_36pt-Black.ttf */; };
+		896359C32E90CC2000F8C7C3 /* DMSans_36pt-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359752E90CC2000F8C7C3 /* DMSans_36pt-BlackItalic.ttf */; };
+		896359C42E90CC2000F8C7C3 /* DMSans_36pt-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359762E90CC2000F8C7C3 /* DMSans_36pt-Bold.ttf */; };
+		896359C52E90CC2000F8C7C3 /* DMSans_36pt-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359772E90CC2000F8C7C3 /* DMSans_36pt-BoldItalic.ttf */; };
+		896359C62E90CC2000F8C7C3 /* DMSans_36pt-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359782E90CC2000F8C7C3 /* DMSans_36pt-ExtraBold.ttf */; };
+		896359C72E90CC2000F8C7C3 /* DMSans_36pt-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359792E90CC2000F8C7C3 /* DMSans_36pt-ExtraBoldItalic.ttf */; };
+		896359C82E90CC2000F8C7C3 /* DMSans_36pt-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963597A2E90CC2000F8C7C3 /* DMSans_36pt-ExtraLight.ttf */; };
+		896359C92E90CC2000F8C7C3 /* DMSans_36pt-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963597B2E90CC2000F8C7C3 /* DMSans_36pt-ExtraLightItalic.ttf */; };
+		896359CA2E90CC2000F8C7C3 /* DMSans_36pt-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963597C2E90CC2000F8C7C3 /* DMSans_36pt-Italic.ttf */; };
+		896359CB2E90CC2000F8C7C3 /* DMSans_36pt-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963597D2E90CC2000F8C7C3 /* DMSans_36pt-Light.ttf */; };
+		896359CC2E90CC2000F8C7C3 /* DMSans_36pt-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963597E2E90CC2000F8C7C3 /* DMSans_36pt-LightItalic.ttf */; };
+		896359CD2E90CC2000F8C7C3 /* DMSans_36pt-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963597F2E90CC2000F8C7C3 /* DMSans_36pt-Medium.ttf */; };
+		896359CE2E90CC2000F8C7C3 /* DMSans_36pt-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359802E90CC2000F8C7C3 /* DMSans_36pt-MediumItalic.ttf */; };
+		896359CF2E90CC2000F8C7C3 /* DMSans_36pt-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359812E90CC2000F8C7C3 /* DMSans_36pt-Regular.ttf */; };
+		896359D02E90CC2000F8C7C3 /* DMSans_36pt-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359822E90CC2000F8C7C3 /* DMSans_36pt-SemiBold.ttf */; };
+		896359D12E90CC2000F8C7C3 /* DMSans_36pt-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359832E90CC2000F8C7C3 /* DMSans_36pt-SemiBoldItalic.ttf */; };
+		896359D22E90CC2000F8C7C3 /* DMSans_36pt-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359842E90CC2000F8C7C3 /* DMSans_36pt-Thin.ttf */; };
+		896359D32E90CC2000F8C7C3 /* DMSans_36pt-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359852E90CC2000F8C7C3 /* DMSans_36pt-ThinItalic.ttf */; };
+		896359D42E90CC2000F8C7C3 /* DMSans-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359862E90CC2000F8C7C3 /* DMSans-Black.ttf */; };
+		896359D52E90CC2000F8C7C3 /* DMSans-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359872E90CC2000F8C7C3 /* DMSans-BlackItalic.ttf */; };
+		896359D62E90CC2000F8C7C3 /* DMSans-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359882E90CC2000F8C7C3 /* DMSans-Bold.ttf */; };
+		896359D72E90CC2000F8C7C3 /* DMSans-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359892E90CC2000F8C7C3 /* DMSans-BoldItalic.ttf */; };
+		896359D82E90CC2000F8C7C3 /* DMSans-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963598A2E90CC2000F8C7C3 /* DMSans-ExtraBold.ttf */; };
+		896359D92E90CC2000F8C7C3 /* DMSans-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963598B2E90CC2000F8C7C3 /* DMSans-ExtraBoldItalic.ttf */; };
+		896359DA2E90CC2000F8C7C3 /* DMSans-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963598C2E90CC2000F8C7C3 /* DMSans-ExtraLight.ttf */; };
+		896359DB2E90CC2000F8C7C3 /* DMSans-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963598D2E90CC2000F8C7C3 /* DMSans-ExtraLightItalic.ttf */; };
+		896359DC2E90CC2000F8C7C3 /* DMSans-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963598E2E90CC2000F8C7C3 /* DMSans-Italic.ttf */; };
+		896359DD2E90CC2000F8C7C3 /* DMSans-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963598F2E90CC2000F8C7C3 /* DMSans-Light.ttf */; };
+		896359DE2E90CC2000F8C7C3 /* DMSans-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359902E90CC2000F8C7C3 /* DMSans-LightItalic.ttf */; };
+		896359DF2E90CC2000F8C7C3 /* DMSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359912E90CC2000F8C7C3 /* DMSans-Medium.ttf */; };
+		896359E02E90CC2000F8C7C3 /* DMSans-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359922E90CC2000F8C7C3 /* DMSans-MediumItalic.ttf */; };
+		896359E12E90CC2000F8C7C3 /* DMSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359932E90CC2000F8C7C3 /* DMSans-Regular.ttf */; };
+		896359E22E90CC2000F8C7C3 /* DMSans-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359942E90CC2000F8C7C3 /* DMSans-SemiBold.ttf */; };
+		896359E32E90CC2000F8C7C3 /* DMSans-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359952E90CC2000F8C7C3 /* DMSans-SemiBoldItalic.ttf */; };
+		896359E42E90CC2000F8C7C3 /* DMSans-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359962E90CC2000F8C7C3 /* DMSans-Thin.ttf */; };
+		896359E52E90CC2000F8C7C3 /* DMSans-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359972E90CC2000F8C7C3 /* DMSans-ThinItalic.ttf */; };
+		896359E62E90CC2000F8C7C3 /* DMSans-Italic-VariableFont_opsz,wght.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 896359992E90CC2000F8C7C3 /* DMSans-Italic-VariableFont_opsz,wght.ttf */; };
+		896359E72E90CC2000F8C7C3 /* DMSans-VariableFont_opsz,wght.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8963599A2E90CC2000F8C7C3 /* DMSans-VariableFont_opsz,wght.ttf */; };
+		896359E82E90CC2000F8C7C3 /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8963599B2E90CC2000F8C7C3 /* OFL.txt */; };
+		896359E92E90CC2000F8C7C3 /* README.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8963599C2E90CC2000F8C7C3 /* README.txt */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		891D44A92E5EBD7A00AA1496 /* SwiftfulThinking.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwiftfulThinking.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		891D44AC2E5EBD7A00AA1496 /* SwiftfulThinkingApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftfulThinkingApp.swift; sourceTree = "<group>"; };
+		891D44AE2E5EBD7A00AA1496 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		891D44B02E5EBD7B00AA1496 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		891D44B32E5EBD7B00AA1496 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		891D44BA2E5EBD9300AA1496 /* FrameBootcamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrameBootcamp.swift; sourceTree = "<group>"; };
+		891D44BC2E5F7A5900AA1496 /* BackgroundAndOverlayBootcamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundAndOverlayBootcamp.swift; sourceTree = "<group>"; };
+		891D44BE2E5FB8A000AA1496 /* StacksBootcamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StacksBootcamp.swift; sourceTree = "<group>"; };
+		891D44DD2E6381A400AA1496 /* PaddingAndSpacerBootcamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaddingAndSpacerBootcamp.swift; sourceTree = "<group>"; };
+		891D44DF2E64BCE200AA1496 /* SpacerBootcamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpacerBootcamp.swift; sourceTree = "<group>"; };
+		8963594A2E904A8300F8C7C3 /* State.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = State.swift; sourceTree = "<group>"; };
+		8963594C2E90A76000F8C7C3 /* SecondView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecondView.swift; sourceTree = "<group>"; };
+		8963594E2E90CB9800F8C7C3 /* HomePage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomePage.swift; sourceTree = "<group>"; };
+		896359502E90CC2000F8C7C3 /* DMSans_18pt-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_18pt-Black.ttf"; sourceTree = "<group>"; };
+		896359512E90CC2000F8C7C3 /* DMSans_18pt-BlackItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_18pt-BlackItalic.ttf"; sourceTree = "<group>"; };
+		896359522E90CC2000F8C7C3 /* DMSans_18pt-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_18pt-Bold.ttf"; sourceTree = "<group>"; };
+		896359532E90CC2000F8C7C3 /* DMSans_18pt-BoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_18pt-BoldItalic.ttf"; sourceTree = "<group>"; };
+		896359542E90CC2000F8C7C3 /* DMSans_18pt-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_18pt-ExtraBold.ttf"; sourceTree = "<group>"; };
+		896359552E90CC2000F8C7C3 /* DMSans_18pt-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_18pt-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		896359562E90CC2000F8C7C3 /* DMSans_18pt-ExtraLight.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_18pt-ExtraLight.ttf"; sourceTree = "<group>"; };
+		896359572E90CC2000F8C7C3 /* DMSans_18pt-ExtraLightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_18pt-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		896359582E90CC2000F8C7C3 /* DMSans_18pt-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_18pt-Italic.ttf"; sourceTree = "<group>"; };
+		896359592E90CC2000F8C7C3 /* DMSans_18pt-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_18pt-Light.ttf"; sourceTree = "<group>"; };
+		8963595A2E90CC2000F8C7C3 /* DMSans_18pt-LightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_18pt-LightItalic.ttf"; sourceTree = "<group>"; };
+		8963595B2E90CC2000F8C7C3 /* DMSans_18pt-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_18pt-Medium.ttf"; sourceTree = "<group>"; };
+		8963595C2E90CC2000F8C7C3 /* DMSans_18pt-MediumItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_18pt-MediumItalic.ttf"; sourceTree = "<group>"; };
+		8963595D2E90CC2000F8C7C3 /* DMSans_18pt-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_18pt-Regular.ttf"; sourceTree = "<group>"; };
+		8963595E2E90CC2000F8C7C3 /* DMSans_18pt-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_18pt-SemiBold.ttf"; sourceTree = "<group>"; };
+		8963595F2E90CC2000F8C7C3 /* DMSans_18pt-SemiBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_18pt-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		896359602E90CC2000F8C7C3 /* DMSans_18pt-Thin.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_18pt-Thin.ttf"; sourceTree = "<group>"; };
+		896359612E90CC2000F8C7C3 /* DMSans_18pt-ThinItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_18pt-ThinItalic.ttf"; sourceTree = "<group>"; };
+		896359622E90CC2000F8C7C3 /* DMSans_24pt-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_24pt-Black.ttf"; sourceTree = "<group>"; };
+		896359632E90CC2000F8C7C3 /* DMSans_24pt-BlackItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_24pt-BlackItalic.ttf"; sourceTree = "<group>"; };
+		896359642E90CC2000F8C7C3 /* DMSans_24pt-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_24pt-Bold.ttf"; sourceTree = "<group>"; };
+		896359652E90CC2000F8C7C3 /* DMSans_24pt-BoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_24pt-BoldItalic.ttf"; sourceTree = "<group>"; };
+		896359662E90CC2000F8C7C3 /* DMSans_24pt-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_24pt-ExtraBold.ttf"; sourceTree = "<group>"; };
+		896359672E90CC2000F8C7C3 /* DMSans_24pt-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_24pt-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		896359682E90CC2000F8C7C3 /* DMSans_24pt-ExtraLight.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_24pt-ExtraLight.ttf"; sourceTree = "<group>"; };
+		896359692E90CC2000F8C7C3 /* DMSans_24pt-ExtraLightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_24pt-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		8963596A2E90CC2000F8C7C3 /* DMSans_24pt-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_24pt-Italic.ttf"; sourceTree = "<group>"; };
+		8963596B2E90CC2000F8C7C3 /* DMSans_24pt-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_24pt-Light.ttf"; sourceTree = "<group>"; };
+		8963596C2E90CC2000F8C7C3 /* DMSans_24pt-LightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_24pt-LightItalic.ttf"; sourceTree = "<group>"; };
+		8963596D2E90CC2000F8C7C3 /* DMSans_24pt-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_24pt-Medium.ttf"; sourceTree = "<group>"; };
+		8963596E2E90CC2000F8C7C3 /* DMSans_24pt-MediumItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_24pt-MediumItalic.ttf"; sourceTree = "<group>"; };
+		8963596F2E90CC2000F8C7C3 /* DMSans_24pt-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_24pt-Regular.ttf"; sourceTree = "<group>"; };
+		896359702E90CC2000F8C7C3 /* DMSans_24pt-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_24pt-SemiBold.ttf"; sourceTree = "<group>"; };
+		896359712E90CC2000F8C7C3 /* DMSans_24pt-SemiBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_24pt-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		896359722E90CC2000F8C7C3 /* DMSans_24pt-Thin.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_24pt-Thin.ttf"; sourceTree = "<group>"; };
+		896359732E90CC2000F8C7C3 /* DMSans_24pt-ThinItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_24pt-ThinItalic.ttf"; sourceTree = "<group>"; };
+		896359742E90CC2000F8C7C3 /* DMSans_36pt-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_36pt-Black.ttf"; sourceTree = "<group>"; };
+		896359752E90CC2000F8C7C3 /* DMSans_36pt-BlackItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_36pt-BlackItalic.ttf"; sourceTree = "<group>"; };
+		896359762E90CC2000F8C7C3 /* DMSans_36pt-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_36pt-Bold.ttf"; sourceTree = "<group>"; };
+		896359772E90CC2000F8C7C3 /* DMSans_36pt-BoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_36pt-BoldItalic.ttf"; sourceTree = "<group>"; };
+		896359782E90CC2000F8C7C3 /* DMSans_36pt-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_36pt-ExtraBold.ttf"; sourceTree = "<group>"; };
+		896359792E90CC2000F8C7C3 /* DMSans_36pt-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_36pt-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		8963597A2E90CC2000F8C7C3 /* DMSans_36pt-ExtraLight.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_36pt-ExtraLight.ttf"; sourceTree = "<group>"; };
+		8963597B2E90CC2000F8C7C3 /* DMSans_36pt-ExtraLightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_36pt-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		8963597C2E90CC2000F8C7C3 /* DMSans_36pt-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_36pt-Italic.ttf"; sourceTree = "<group>"; };
+		8963597D2E90CC2000F8C7C3 /* DMSans_36pt-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_36pt-Light.ttf"; sourceTree = "<group>"; };
+		8963597E2E90CC2000F8C7C3 /* DMSans_36pt-LightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_36pt-LightItalic.ttf"; sourceTree = "<group>"; };
+		8963597F2E90CC2000F8C7C3 /* DMSans_36pt-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_36pt-Medium.ttf"; sourceTree = "<group>"; };
+		896359802E90CC2000F8C7C3 /* DMSans_36pt-MediumItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_36pt-MediumItalic.ttf"; sourceTree = "<group>"; };
+		896359812E90CC2000F8C7C3 /* DMSans_36pt-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_36pt-Regular.ttf"; sourceTree = "<group>"; };
+		896359822E90CC2000F8C7C3 /* DMSans_36pt-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_36pt-SemiBold.ttf"; sourceTree = "<group>"; };
+		896359832E90CC2000F8C7C3 /* DMSans_36pt-SemiBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_36pt-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		896359842E90CC2000F8C7C3 /* DMSans_36pt-Thin.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_36pt-Thin.ttf"; sourceTree = "<group>"; };
+		896359852E90CC2000F8C7C3 /* DMSans_36pt-ThinItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans_36pt-ThinItalic.ttf"; sourceTree = "<group>"; };
+		896359862E90CC2000F8C7C3 /* DMSans-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans-Black.ttf"; sourceTree = "<group>"; };
+		896359872E90CC2000F8C7C3 /* DMSans-BlackItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans-BlackItalic.ttf"; sourceTree = "<group>"; };
+		896359882E90CC2000F8C7C3 /* DMSans-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans-Bold.ttf"; sourceTree = "<group>"; };
+		896359892E90CC2000F8C7C3 /* DMSans-BoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans-BoldItalic.ttf"; sourceTree = "<group>"; };
+		8963598A2E90CC2000F8C7C3 /* DMSans-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans-ExtraBold.ttf"; sourceTree = "<group>"; };
+		8963598B2E90CC2000F8C7C3 /* DMSans-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		8963598C2E90CC2000F8C7C3 /* DMSans-ExtraLight.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans-ExtraLight.ttf"; sourceTree = "<group>"; };
+		8963598D2E90CC2000F8C7C3 /* DMSans-ExtraLightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		8963598E2E90CC2000F8C7C3 /* DMSans-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans-Italic.ttf"; sourceTree = "<group>"; };
+		8963598F2E90CC2000F8C7C3 /* DMSans-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans-Light.ttf"; sourceTree = "<group>"; };
+		896359902E90CC2000F8C7C3 /* DMSans-LightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans-LightItalic.ttf"; sourceTree = "<group>"; };
+		896359912E90CC2000F8C7C3 /* DMSans-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans-Medium.ttf"; sourceTree = "<group>"; };
+		896359922E90CC2000F8C7C3 /* DMSans-MediumItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans-MediumItalic.ttf"; sourceTree = "<group>"; };
+		896359932E90CC2000F8C7C3 /* DMSans-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans-Regular.ttf"; sourceTree = "<group>"; };
+		896359942E90CC2000F8C7C3 /* DMSans-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans-SemiBold.ttf"; sourceTree = "<group>"; };
+		896359952E90CC2000F8C7C3 /* DMSans-SemiBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		896359962E90CC2000F8C7C3 /* DMSans-Thin.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans-Thin.ttf"; sourceTree = "<group>"; };
+		896359972E90CC2000F8C7C3 /* DMSans-ThinItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans-ThinItalic.ttf"; sourceTree = "<group>"; };
+		896359992E90CC2000F8C7C3 /* DMSans-Italic-VariableFont_opsz,wght.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans-Italic-VariableFont_opsz,wght.ttf"; sourceTree = "<group>"; };
+		8963599A2E90CC2000F8C7C3 /* DMSans-VariableFont_opsz,wght.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSans-VariableFont_opsz,wght.ttf"; sourceTree = "<group>"; };
+		8963599B2E90CC2000F8C7C3 /* OFL.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = OFL.txt; sourceTree = "<group>"; };
+		8963599C2E90CC2000F8C7C3 /* README.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = README.txt; sourceTree = "<group>"; };
+		896359EA2E90CC3500F8C7C3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		891D44A62E5EBD7A00AA1496 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		891D44A02E5EBD7A00AA1496 = {
+			isa = PBXGroup;
+			children = (
+				8963594E2E90CB9800F8C7C3 /* HomePage.swift */,
+				8963594A2E904A8300F8C7C3 /* State.swift */,
+				8963594C2E90A76000F8C7C3 /* SecondView.swift */,
+				891D44AB2E5EBD7A00AA1496 /* SwiftfulThinking */,
+				891D44AA2E5EBD7A00AA1496 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		891D44AA2E5EBD7A00AA1496 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				891D44A92E5EBD7A00AA1496 /* SwiftfulThinking.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		891D44AB2E5EBD7A00AA1496 /* SwiftfulThinking */ = {
+			isa = PBXGroup;
+			children = (
+				896359EA2E90CC3500F8C7C3 /* Info.plist */,
+				891D44AC2E5EBD7A00AA1496 /* SwiftfulThinkingApp.swift */,
+				891D44AE2E5EBD7A00AA1496 /* ContentView.swift */,
+				891D44B02E5EBD7B00AA1496 /* Assets.xcassets */,
+				891D44B22E5EBD7B00AA1496 /* Preview Content */,
+				891D44BA2E5EBD9300AA1496 /* FrameBootcamp.swift */,
+				891D44BC2E5F7A5900AA1496 /* BackgroundAndOverlayBootcamp.swift */,
+				891D44BE2E5FB8A000AA1496 /* StacksBootcamp.swift */,
+				891D44DD2E6381A400AA1496 /* PaddingAndSpacerBootcamp.swift */,
+				891D44DF2E64BCE200AA1496 /* SpacerBootcamp.swift */,
+				8963599D2E90CC2000F8C7C3 /* DM_Sans */,
+			);
+			path = SwiftfulThinking;
+			sourceTree = "<group>";
+		};
+		891D44B22E5EBD7B00AA1496 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				891D44B32E5EBD7B00AA1496 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		896359982E90CC2000F8C7C3 /* static */ = {
+			isa = PBXGroup;
+			children = (
+				896359502E90CC2000F8C7C3 /* DMSans_18pt-Black.ttf */,
+				896359512E90CC2000F8C7C3 /* DMSans_18pt-BlackItalic.ttf */,
+				896359522E90CC2000F8C7C3 /* DMSans_18pt-Bold.ttf */,
+				896359532E90CC2000F8C7C3 /* DMSans_18pt-BoldItalic.ttf */,
+				896359542E90CC2000F8C7C3 /* DMSans_18pt-ExtraBold.ttf */,
+				896359552E90CC2000F8C7C3 /* DMSans_18pt-ExtraBoldItalic.ttf */,
+				896359562E90CC2000F8C7C3 /* DMSans_18pt-ExtraLight.ttf */,
+				896359572E90CC2000F8C7C3 /* DMSans_18pt-ExtraLightItalic.ttf */,
+				896359582E90CC2000F8C7C3 /* DMSans_18pt-Italic.ttf */,
+				896359592E90CC2000F8C7C3 /* DMSans_18pt-Light.ttf */,
+				8963595A2E90CC2000F8C7C3 /* DMSans_18pt-LightItalic.ttf */,
+				8963595B2E90CC2000F8C7C3 /* DMSans_18pt-Medium.ttf */,
+				8963595C2E90CC2000F8C7C3 /* DMSans_18pt-MediumItalic.ttf */,
+				8963595D2E90CC2000F8C7C3 /* DMSans_18pt-Regular.ttf */,
+				8963595E2E90CC2000F8C7C3 /* DMSans_18pt-SemiBold.ttf */,
+				8963595F2E90CC2000F8C7C3 /* DMSans_18pt-SemiBoldItalic.ttf */,
+				896359602E90CC2000F8C7C3 /* DMSans_18pt-Thin.ttf */,
+				896359612E90CC2000F8C7C3 /* DMSans_18pt-ThinItalic.ttf */,
+				896359622E90CC2000F8C7C3 /* DMSans_24pt-Black.ttf */,
+				896359632E90CC2000F8C7C3 /* DMSans_24pt-BlackItalic.ttf */,
+				896359642E90CC2000F8C7C3 /* DMSans_24pt-Bold.ttf */,
+				896359652E90CC2000F8C7C3 /* DMSans_24pt-BoldItalic.ttf */,
+				896359662E90CC2000F8C7C3 /* DMSans_24pt-ExtraBold.ttf */,
+				896359672E90CC2000F8C7C3 /* DMSans_24pt-ExtraBoldItalic.ttf */,
+				896359682E90CC2000F8C7C3 /* DMSans_24pt-ExtraLight.ttf */,
+				896359692E90CC2000F8C7C3 /* DMSans_24pt-ExtraLightItalic.ttf */,
+				8963596A2E90CC2000F8C7C3 /* DMSans_24pt-Italic.ttf */,
+				8963596B2E90CC2000F8C7C3 /* DMSans_24pt-Light.ttf */,
+				8963596C2E90CC2000F8C7C3 /* DMSans_24pt-LightItalic.ttf */,
+				8963596D2E90CC2000F8C7C3 /* DMSans_24pt-Medium.ttf */,
+				8963596E2E90CC2000F8C7C3 /* DMSans_24pt-MediumItalic.ttf */,
+				8963596F2E90CC2000F8C7C3 /* DMSans_24pt-Regular.ttf */,
+				896359702E90CC2000F8C7C3 /* DMSans_24pt-SemiBold.ttf */,
+				896359712E90CC2000F8C7C3 /* DMSans_24pt-SemiBoldItalic.ttf */,
+				896359722E90CC2000F8C7C3 /* DMSans_24pt-Thin.ttf */,
+				896359732E90CC2000F8C7C3 /* DMSans_24pt-ThinItalic.ttf */,
+				896359742E90CC2000F8C7C3 /* DMSans_36pt-Black.ttf */,
+				896359752E90CC2000F8C7C3 /* DMSans_36pt-BlackItalic.ttf */,
+				896359762E90CC2000F8C7C3 /* DMSans_36pt-Bold.ttf */,
+				896359772E90CC2000F8C7C3 /* DMSans_36pt-BoldItalic.ttf */,
+				896359782E90CC2000F8C7C3 /* DMSans_36pt-ExtraBold.ttf */,
+				896359792E90CC2000F8C7C3 /* DMSans_36pt-ExtraBoldItalic.ttf */,
+				8963597A2E90CC2000F8C7C3 /* DMSans_36pt-ExtraLight.ttf */,
+				8963597B2E90CC2000F8C7C3 /* DMSans_36pt-ExtraLightItalic.ttf */,
+				8963597C2E90CC2000F8C7C3 /* DMSans_36pt-Italic.ttf */,
+				8963597D2E90CC2000F8C7C3 /* DMSans_36pt-Light.ttf */,
+				8963597E2E90CC2000F8C7C3 /* DMSans_36pt-LightItalic.ttf */,
+				8963597F2E90CC2000F8C7C3 /* DMSans_36pt-Medium.ttf */,
+				896359802E90CC2000F8C7C3 /* DMSans_36pt-MediumItalic.ttf */,
+				896359812E90CC2000F8C7C3 /* DMSans_36pt-Regular.ttf */,
+				896359822E90CC2000F8C7C3 /* DMSans_36pt-SemiBold.ttf */,
+				896359832E90CC2000F8C7C3 /* DMSans_36pt-SemiBoldItalic.ttf */,
+				896359842E90CC2000F8C7C3 /* DMSans_36pt-Thin.ttf */,
+				896359852E90CC2000F8C7C3 /* DMSans_36pt-ThinItalic.ttf */,
+				896359862E90CC2000F8C7C3 /* DMSans-Black.ttf */,
+				896359872E90CC2000F8C7C3 /* DMSans-BlackItalic.ttf */,
+				896359882E90CC2000F8C7C3 /* DMSans-Bold.ttf */,
+				896359892E90CC2000F8C7C3 /* DMSans-BoldItalic.ttf */,
+				8963598A2E90CC2000F8C7C3 /* DMSans-ExtraBold.ttf */,
+				8963598B2E90CC2000F8C7C3 /* DMSans-ExtraBoldItalic.ttf */,
+				8963598C2E90CC2000F8C7C3 /* DMSans-ExtraLight.ttf */,
+				8963598D2E90CC2000F8C7C3 /* DMSans-ExtraLightItalic.ttf */,
+				8963598E2E90CC2000F8C7C3 /* DMSans-Italic.ttf */,
+				8963598F2E90CC2000F8C7C3 /* DMSans-Light.ttf */,
+				896359902E90CC2000F8C7C3 /* DMSans-LightItalic.ttf */,
+				896359912E90CC2000F8C7C3 /* DMSans-Medium.ttf */,
+				896359922E90CC2000F8C7C3 /* DMSans-MediumItalic.ttf */,
+				896359932E90CC2000F8C7C3 /* DMSans-Regular.ttf */,
+				896359942E90CC2000F8C7C3 /* DMSans-SemiBold.ttf */,
+				896359952E90CC2000F8C7C3 /* DMSans-SemiBoldItalic.ttf */,
+				896359962E90CC2000F8C7C3 /* DMSans-Thin.ttf */,
+				896359972E90CC2000F8C7C3 /* DMSans-ThinItalic.ttf */,
+			);
+			path = static;
+			sourceTree = "<group>";
+		};
+		8963599D2E90CC2000F8C7C3 /* DM_Sans */ = {
+			isa = PBXGroup;
+			children = (
+				896359982E90CC2000F8C7C3 /* static */,
+				896359992E90CC2000F8C7C3 /* DMSans-Italic-VariableFont_opsz,wght.ttf */,
+				8963599A2E90CC2000F8C7C3 /* DMSans-VariableFont_opsz,wght.ttf */,
+				8963599B2E90CC2000F8C7C3 /* OFL.txt */,
+				8963599C2E90CC2000F8C7C3 /* README.txt */,
+			);
+			path = DM_Sans;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		891D44A82E5EBD7A00AA1496 /* SwiftfulThinking */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 891D44B72E5EBD7B00AA1496 /* Build configuration list for PBXNativeTarget "SwiftfulThinking" */;
+			buildPhases = (
+				891D44A52E5EBD7A00AA1496 /* Sources */,
+				891D44A62E5EBD7A00AA1496 /* Frameworks */,
+				891D44A72E5EBD7A00AA1496 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SwiftfulThinking;
+			productName = SwiftfulThinking;
+			productReference = 891D44A92E5EBD7A00AA1496 /* SwiftfulThinking.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		891D44A12E5EBD7A00AA1496 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					891D44A82E5EBD7A00AA1496 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = 891D44A42E5EBD7A00AA1496 /* Build configuration list for PBXProject "SwiftfulThinking" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 891D44A02E5EBD7A00AA1496;
+			productRefGroup = 891D44AA2E5EBD7A00AA1496 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				891D44A82E5EBD7A00AA1496 /* SwiftfulThinking */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		891D44A72E5EBD7A00AA1496 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				896359A72E90CC2000F8C7C3 /* DMSans_18pt-Light.ttf in Resources */,
+				896359DF2E90CC2000F8C7C3 /* DMSans-Medium.ttf in Resources */,
+				896359C72E90CC2000F8C7C3 /* DMSans_36pt-ExtraBoldItalic.ttf in Resources */,
+				896359B02E90CC2000F8C7C3 /* DMSans_24pt-Black.ttf in Resources */,
+				896359B82E90CC2000F8C7C3 /* DMSans_24pt-Italic.ttf in Resources */,
+				896359E22E90CC2000F8C7C3 /* DMSans-SemiBold.ttf in Resources */,
+				896359BF2E90CC2000F8C7C3 /* DMSans_24pt-SemiBoldItalic.ttf in Resources */,
+				896359CA2E90CC2000F8C7C3 /* DMSans_36pt-Italic.ttf in Resources */,
+				896359D32E90CC2000F8C7C3 /* DMSans_36pt-ThinItalic.ttf in Resources */,
+				896359C22E90CC2000F8C7C3 /* DMSans_36pt-Black.ttf in Resources */,
+				896359DE2E90CC2000F8C7C3 /* DMSans-LightItalic.ttf in Resources */,
+				891D44B42E5EBD7B00AA1496 /* Preview Assets.xcassets in Resources */,
+				896359D12E90CC2000F8C7C3 /* DMSans_36pt-SemiBoldItalic.ttf in Resources */,
+				896359A92E90CC2000F8C7C3 /* DMSans_18pt-Medium.ttf in Resources */,
+				896359C02E90CC2000F8C7C3 /* DMSans_24pt-Thin.ttf in Resources */,
+				896359B72E90CC2000F8C7C3 /* DMSans_24pt-ExtraLightItalic.ttf in Resources */,
+				896359E92E90CC2000F8C7C3 /* README.txt in Resources */,
+				896359E12E90CC2000F8C7C3 /* DMSans-Regular.ttf in Resources */,
+				896359BA2E90CC2000F8C7C3 /* DMSans_24pt-LightItalic.ttf in Resources */,
+				896359BE2E90CC2000F8C7C3 /* DMSans_24pt-SemiBold.ttf in Resources */,
+				896359D02E90CC2000F8C7C3 /* DMSans_36pt-SemiBold.ttf in Resources */,
+				8963599F2E90CC2000F8C7C3 /* DMSans_18pt-BlackItalic.ttf in Resources */,
+				896359DC2E90CC2000F8C7C3 /* DMSans-Italic.ttf in Resources */,
+				896359AB2E90CC2000F8C7C3 /* DMSans_18pt-Regular.ttf in Resources */,
+				896359DD2E90CC2000F8C7C3 /* DMSans-Light.ttf in Resources */,
+				896359A62E90CC2000F8C7C3 /* DMSans_18pt-Italic.ttf in Resources */,
+				896359B42E90CC2000F8C7C3 /* DMSans_24pt-ExtraBold.ttf in Resources */,
+				896359D62E90CC2000F8C7C3 /* DMSans-Bold.ttf in Resources */,
+				896359BD2E90CC2000F8C7C3 /* DMSans_24pt-Regular.ttf in Resources */,
+				896359C12E90CC2000F8C7C3 /* DMSans_24pt-ThinItalic.ttf in Resources */,
+				896359C82E90CC2000F8C7C3 /* DMSans_36pt-ExtraLight.ttf in Resources */,
+				896359D92E90CC2000F8C7C3 /* DMSans-ExtraBoldItalic.ttf in Resources */,
+				896359AF2E90CC2000F8C7C3 /* DMSans_18pt-ThinItalic.ttf in Resources */,
+				896359B92E90CC2000F8C7C3 /* DMSans_24pt-Light.ttf in Resources */,
+				896359A82E90CC2000F8C7C3 /* DMSans_18pt-LightItalic.ttf in Resources */,
+				896359D52E90CC2000F8C7C3 /* DMSans-BlackItalic.ttf in Resources */,
+				896359E52E90CC2000F8C7C3 /* DMSans-ThinItalic.ttf in Resources */,
+				896359D82E90CC2000F8C7C3 /* DMSans-ExtraBold.ttf in Resources */,
+				896359BC2E90CC2000F8C7C3 /* DMSans_24pt-MediumItalic.ttf in Resources */,
+				896359A02E90CC2000F8C7C3 /* DMSans_18pt-Bold.ttf in Resources */,
+				896359E02E90CC2000F8C7C3 /* DMSans-MediumItalic.ttf in Resources */,
+				896359BB2E90CC2000F8C7C3 /* DMSans_24pt-Medium.ttf in Resources */,
+				896359C62E90CC2000F8C7C3 /* DMSans_36pt-ExtraBold.ttf in Resources */,
+				896359E42E90CC2000F8C7C3 /* DMSans-Thin.ttf in Resources */,
+				891D44B12E5EBD7B00AA1496 /* Assets.xcassets in Resources */,
+				896359B52E90CC2000F8C7C3 /* DMSans_24pt-ExtraBoldItalic.ttf in Resources */,
+				896359C32E90CC2000F8C7C3 /* DMSans_36pt-BlackItalic.ttf in Resources */,
+				896359D72E90CC2000F8C7C3 /* DMSans-BoldItalic.ttf in Resources */,
+				896359E62E90CC2000F8C7C3 /* DMSans-Italic-VariableFont_opsz,wght.ttf in Resources */,
+				896359AE2E90CC2000F8C7C3 /* DMSans_18pt-Thin.ttf in Resources */,
+				896359CC2E90CC2000F8C7C3 /* DMSans_36pt-LightItalic.ttf in Resources */,
+				896359A52E90CC2000F8C7C3 /* DMSans_18pt-ExtraLightItalic.ttf in Resources */,
+				896359D22E90CC2000F8C7C3 /* DMSans_36pt-Thin.ttf in Resources */,
+				896359C52E90CC2000F8C7C3 /* DMSans_36pt-BoldItalic.ttf in Resources */,
+				896359A12E90CC2000F8C7C3 /* DMSans_18pt-BoldItalic.ttf in Resources */,
+				896359B12E90CC2000F8C7C3 /* DMSans_24pt-BlackItalic.ttf in Resources */,
+				896359B22E90CC2000F8C7C3 /* DMSans_24pt-Bold.ttf in Resources */,
+				896359E82E90CC2000F8C7C3 /* OFL.txt in Resources */,
+				896359AA2E90CC2000F8C7C3 /* DMSans_18pt-MediumItalic.ttf in Resources */,
+				896359B32E90CC2000F8C7C3 /* DMSans_24pt-BoldItalic.ttf in Resources */,
+				896359B62E90CC2000F8C7C3 /* DMSans_24pt-ExtraLight.ttf in Resources */,
+				896359CF2E90CC2000F8C7C3 /* DMSans_36pt-Regular.ttf in Resources */,
+				896359DA2E90CC2000F8C7C3 /* DMSans-ExtraLight.ttf in Resources */,
+				896359CE2E90CC2000F8C7C3 /* DMSans_36pt-MediumItalic.ttf in Resources */,
+				896359E72E90CC2000F8C7C3 /* DMSans-VariableFont_opsz,wght.ttf in Resources */,
+				896359A32E90CC2000F8C7C3 /* DMSans_18pt-ExtraBoldItalic.ttf in Resources */,
+				896359CB2E90CC2000F8C7C3 /* DMSans_36pt-Light.ttf in Resources */,
+				896359AC2E90CC2000F8C7C3 /* DMSans_18pt-SemiBold.ttf in Resources */,
+				896359A22E90CC2000F8C7C3 /* DMSans_18pt-ExtraBold.ttf in Resources */,
+				896359C42E90CC2000F8C7C3 /* DMSans_36pt-Bold.ttf in Resources */,
+				896359A42E90CC2000F8C7C3 /* DMSans_18pt-ExtraLight.ttf in Resources */,
+				896359AD2E90CC2000F8C7C3 /* DMSans_18pt-SemiBoldItalic.ttf in Resources */,
+				896359C92E90CC2000F8C7C3 /* DMSans_36pt-ExtraLightItalic.ttf in Resources */,
+				896359DB2E90CC2000F8C7C3 /* DMSans-ExtraLightItalic.ttf in Resources */,
+				896359CD2E90CC2000F8C7C3 /* DMSans_36pt-Medium.ttf in Resources */,
+				896359E32E90CC2000F8C7C3 /* DMSans-SemiBoldItalic.ttf in Resources */,
+				896359D42E90CC2000F8C7C3 /* DMSans-Black.ttf in Resources */,
+				8963599E2E90CC2000F8C7C3 /* DMSans_18pt-Black.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		891D44A52E5EBD7A00AA1496 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				891D44BF2E5FB8A000AA1496 /* StacksBootcamp.swift in Sources */,
+				891D44AF2E5EBD7A00AA1496 /* ContentView.swift in Sources */,
+				891D44DE2E6381A400AA1496 /* PaddingAndSpacerBootcamp.swift in Sources */,
+				8963594D2E90A76000F8C7C3 /* SecondView.swift in Sources */,
+				891D44AD2E5EBD7A00AA1496 /* SwiftfulThinkingApp.swift in Sources */,
+				8963594F2E90CB9800F8C7C3 /* HomePage.swift in Sources */,
+				891D44E02E64BCE200AA1496 /* SpacerBootcamp.swift in Sources */,
+				891D44BB2E5EBD9300AA1496 /* FrameBootcamp.swift in Sources */,
+				891D44BD2E5F7A5900AA1496 /* BackgroundAndOverlayBootcamp.swift in Sources */,
+				8963594B2E904A8300F8C7C3 /* State.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		891D44B52E5EBD7B00AA1496 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		891D44B62E5EBD7B00AA1496 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		891D44B82E5EBD7B00AA1496 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"SwiftfulThinking/Preview Content\"";
+				DEVELOPMENT_TEAM = FRR7RJ635S;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SwiftfulThinking/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.SwiftfulThinking;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		891D44B92E5EBD7B00AA1496 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"SwiftfulThinking/Preview Content\"";
+				DEVELOPMENT_TEAM = FRR7RJ635S;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SwiftfulThinking/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.SwiftfulThinking;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		891D44A42E5EBD7A00AA1496 /* Build configuration list for PBXProject "SwiftfulThinking" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				891D44B52E5EBD7B00AA1496 /* Debug */,
+				891D44B62E5EBD7B00AA1496 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		891D44B72E5EBD7B00AA1496 /* Build configuration list for PBXNativeTarget "SwiftfulThinking" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				891D44B82E5EBD7B00AA1496 /* Debug */,
+				891D44B92E5EBD7B00AA1496 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 891D44A12E5EBD7A00AA1496 /* Project object */;
+}
